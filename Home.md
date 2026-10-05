@@ -1,5 +1,7 @@
 [Welcome to the text-generation-webui wiki!](https://github.com/aibolem/text-generation-webui/wiki/Home/)
 
+<img width="482" height="294" alt="image" src="https://github.com/user-attachments/assets/be2e3e18-37fb-4dca-8588-ba5c031f8050" />
+
 
 # TextGen
 
